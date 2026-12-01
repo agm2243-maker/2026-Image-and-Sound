@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_f4aa8a348a1b40849bbabe005b2d5d16 {
+                #map_d26e7e6d2dc90341942d5c3037f06184 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -259,14 +259,14 @@
     
     <div style="position:fixed; bottom:24px; right:10px; z-index:9999; background:rgba(255,255,255,0.85); padding:3px 6px; font-size:11px; color:#333; border-radius:3px;">Source: NYC Open Data and NYC Compost App</div>
     
-            <div class="folium-map" id="map_f4aa8a348a1b40849bbabe005b2d5d16" ></div>
+            <div class="folium-map" id="map_d26e7e6d2dc90341942d5c3037f06184" ></div>
         
 </body>
 <script>
     
     
-            var map_f4aa8a348a1b40849bbabe005b2d5d16 = L.map(
-                "map_f4aa8a348a1b40849bbabe005b2d5d16",
+            var map_d26e7e6d2dc90341942d5c3037f06184 = L.map(
+                "map_d26e7e6d2dc90341942d5c3037f06184",
                 {
                     center: [40.78658910679944, -73.97570681036638],
                     crs: L.CRS.EPSG3857,
@@ -287,13 +287,13 @@
 
                 }
             );
-            L.control.scale().addTo(map_f4aa8a348a1b40849bbabe005b2d5d16);
+            L.control.scale().addTo(map_d26e7e6d2dc90341942d5c3037f06184);
 
             
 
         
     
-            var tile_layer_3b76ee400b443581f9c1549348b5629d = L.tileLayer(
+            var tile_layer_0c50cbea538889fc1d88d79739ebd8fa = L.tileLayer(
                 "https://tiles.stadiamaps.com/tiles/stamen_terrain/{z}/{x}/{y}.png?api_key=c34cccf3-6540-4f76-b5bb-3d5da199b657",
                 {
   "minZoom": 0,
@@ -310,39 +310,39 @@
             );
         
     
-            tile_layer_3b76ee400b443581f9c1549348b5629d.addTo(map_f4aa8a348a1b40849bbabe005b2d5d16);
+            tile_layer_0c50cbea538889fc1d88d79739ebd8fa.addTo(map_d26e7e6d2dc90341942d5c3037f06184);
         
     
-            var feature_group_63e67d34c2e04e0d167e74d6bb8faf78 = L.featureGroup(
+            var feature_group_fa603d4ce55eb4b63ea05261b7adfa81 = L.featureGroup(
                 {
 }
             );
         
     
-            var circle_marker_721c07eb10a705829c2797d051b92e7e = L.circleMarker(
+            var circle_marker_3253252b3107b15a7e7a506a09ffe11c = L.circleMarker(
                 [40.78331643, -73.98062197],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_844d26c2fc79db7d640adfeb446945a8 = L.popup({
+        var popup_44bbacafd7d6a67e5b67828371836b1a = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_d17b5d32595a7455d241d35ff653e6fb = $(`<div id="html_d17b5d32595a7455d241d35ff653e6fb" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 78 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_844d26c2fc79db7d640adfeb446945a8.setContent(html_d17b5d32595a7455d241d35ff653e6fb);
+                var html_f5961d8117be369dfa73e2079cb657c2 = $(`<div id="html_f5961d8117be369dfa73e2079cb657c2" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 78 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_44bbacafd7d6a67e5b67828371836b1a.setContent(html_f5961d8117be369dfa73e2079cb657c2);
             
         
 
-        circle_marker_721c07eb10a705829c2797d051b92e7e.bindPopup(popup_844d26c2fc79db7d640adfeb446945a8)
+        circle_marker_3253252b3107b15a7e7a506a09ffe11c.bindPopup(popup_44bbacafd7d6a67e5b67828371836b1a)
         ;
 
         
     
     
-            circle_marker_721c07eb10a705829c2797d051b92e7e.bindTooltip(
+            circle_marker_3253252b3107b15a7e7a506a09ffe11c.bindTooltip(
                 `<div>
                      Broadway &amp; W 78 St | Bin
                  </div>`,
@@ -352,30 +352,30 @@
             );
         
     
-            var circle_marker_3a8004c89d8fe2f6488dbcfdd7e2acd2 = L.circleMarker(
+            var circle_marker_9b7ad67900b11652bef9182c920d275a = L.circleMarker(
                 [40.778733017286, -73.977835967195],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_7470f2238620e9d3f67191a8351c9383 = L.popup({
+        var popup_e9dbd967020c39840364dbcb5263c094 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_9b9f87d2f0d80eaa33e832c402eeea44 = $(`<div id="html_9b9f87d2f0d80eaa33e832c402eeea44" style="width: 100.0%; height: 100.0%;"><strong>Columbus Ave &amp; W 74 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_7470f2238620e9d3f67191a8351c9383.setContent(html_9b9f87d2f0d80eaa33e832c402eeea44);
+                var html_c015c4bf88b9618a998b9921829e3519 = $(`<div id="html_c015c4bf88b9618a998b9921829e3519" style="width: 100.0%; height: 100.0%;"><strong>Columbus Ave &amp; W 74 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_e9dbd967020c39840364dbcb5263c094.setContent(html_c015c4bf88b9618a998b9921829e3519);
             
         
 
-        circle_marker_3a8004c89d8fe2f6488dbcfdd7e2acd2.bindPopup(popup_7470f2238620e9d3f67191a8351c9383)
+        circle_marker_9b7ad67900b11652bef9182c920d275a.bindPopup(popup_e9dbd967020c39840364dbcb5263c094)
         ;
 
         
     
     
-            circle_marker_3a8004c89d8fe2f6488dbcfdd7e2acd2.bindTooltip(
+            circle_marker_9b7ad67900b11652bef9182c920d275a.bindTooltip(
                 `<div>
                      Columbus Ave &amp; W 74 St | Bin
                  </div>`,
@@ -385,30 +385,30 @@
             );
         
     
-            var circle_marker_adebfbf3cf1fe30c01a167375a6585ba = L.circleMarker(
+            var circle_marker_f9abab67da75ebd1b14431cfcbef9e10 = L.circleMarker(
                 [40.77622161, -73.9761931],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_212c8d5d02d709e84ed374f67c2c162e = L.popup({
+        var popup_d5fcfd32ffc0da0280120ec95e0c8027 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_2a8ef491ebb70d7ef8f6d55815e9f31d = $(`<div id="html_2a8ef491ebb70d7ef8f6d55815e9f31d" style="width: 100.0%; height: 100.0%;"><strong>W 72 St &amp; Central Park W</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_212c8d5d02d709e84ed374f67c2c162e.setContent(html_2a8ef491ebb70d7ef8f6d55815e9f31d);
+                var html_4a0e46b4e1fab21c1ed63f011f6a3df2 = $(`<div id="html_4a0e46b4e1fab21c1ed63f011f6a3df2" style="width: 100.0%; height: 100.0%;"><strong>W 72 St &amp; Central Park W</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_d5fcfd32ffc0da0280120ec95e0c8027.setContent(html_4a0e46b4e1fab21c1ed63f011f6a3df2);
             
         
 
-        circle_marker_adebfbf3cf1fe30c01a167375a6585ba.bindPopup(popup_212c8d5d02d709e84ed374f67c2c162e)
+        circle_marker_f9abab67da75ebd1b14431cfcbef9e10.bindPopup(popup_d5fcfd32ffc0da0280120ec95e0c8027)
         ;
 
         
     
     
-            circle_marker_adebfbf3cf1fe30c01a167375a6585ba.bindTooltip(
+            circle_marker_f9abab67da75ebd1b14431cfcbef9e10.bindTooltip(
                 `<div>
                      W 72 St &amp; Central Park W | Bin
                  </div>`,
@@ -418,30 +418,30 @@
             );
         
     
-            var circle_marker_cc6d41c4211d444c7ed776a003606bf7 = L.circleMarker(
+            var circle_marker_d2c3270f1ba8f757a910a93a1ffd867a = L.circleMarker(
                 [40.79837079, -73.96888428],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_49d50517dc81215b10a877a8ba682af8 = L.popup({
+        var popup_9881e9ad5fb04d08f4fe8b23523eb794 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_d6ab203e051f906a8962e1eb83871fb8 = $(`<div id="html_d6ab203e051f906a8962e1eb83871fb8" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 102 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_49d50517dc81215b10a877a8ba682af8.setContent(html_d6ab203e051f906a8962e1eb83871fb8);
+                var html_2df295b944bc554788b9c7f4e71f2078 = $(`<div id="html_2df295b944bc554788b9c7f4e71f2078" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 102 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_9881e9ad5fb04d08f4fe8b23523eb794.setContent(html_2df295b944bc554788b9c7f4e71f2078);
             
         
 
-        circle_marker_cc6d41c4211d444c7ed776a003606bf7.bindPopup(popup_49d50517dc81215b10a877a8ba682af8)
+        circle_marker_d2c3270f1ba8f757a910a93a1ffd867a.bindPopup(popup_9881e9ad5fb04d08f4fe8b23523eb794)
         ;
 
         
     
     
-            circle_marker_cc6d41c4211d444c7ed776a003606bf7.bindTooltip(
+            circle_marker_d2c3270f1ba8f757a910a93a1ffd867a.bindTooltip(
                 `<div>
                      Broadway &amp; W 102 St | Bin
                  </div>`,
@@ -451,30 +451,30 @@
             );
         
     
-            var circle_marker_f48c7d5818631c0593f5adacad065cf8 = L.circleMarker(
+            var circle_marker_5e37356ed73acdadbb7a429cf2d15a96 = L.circleMarker(
                 [40.78911889, -73.96666802],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_535b5229ca5fade3998ac616e2b2dbb7 = L.popup({
+        var popup_7e0d53fde446557b600a6c1b4e454b77 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_8dc6a19783102de62fd27a0317731f76 = $(`<div id="html_8dc6a19783102de62fd27a0317731f76" style="width: 100.0%; height: 100.0%;"><strong>W 92 St &amp; Central Park W</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_535b5229ca5fade3998ac616e2b2dbb7.setContent(html_8dc6a19783102de62fd27a0317731f76);
+                var html_b5863cbbfd9f7605be9ca055f99bd1ed = $(`<div id="html_b5863cbbfd9f7605be9ca055f99bd1ed" style="width: 100.0%; height: 100.0%;"><strong>W 92 St &amp; Central Park W</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_7e0d53fde446557b600a6c1b4e454b77.setContent(html_b5863cbbfd9f7605be9ca055f99bd1ed);
             
         
 
-        circle_marker_f48c7d5818631c0593f5adacad065cf8.bindPopup(popup_535b5229ca5fade3998ac616e2b2dbb7)
+        circle_marker_5e37356ed73acdadbb7a429cf2d15a96.bindPopup(popup_7e0d53fde446557b600a6c1b4e454b77)
         ;
 
         
     
     
-            circle_marker_f48c7d5818631c0593f5adacad065cf8.bindTooltip(
+            circle_marker_5e37356ed73acdadbb7a429cf2d15a96.bindTooltip(
                 `<div>
                      W 92 St &amp; Central Park W | Bin
                  </div>`,
@@ -484,30 +484,30 @@
             );
         
     
-            var circle_marker_f121234b3b129162b06f846216123a28 = L.circleMarker(
+            var circle_marker_4a9a1746542a72216e7fc8b4d420f7c7 = L.circleMarker(
                 [40.77432421, -73.98491538],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_e9d6e5b0b327666188586a0b5ce6d97d = L.popup({
+        var popup_a7abccde17736dbf32633b3e396f0e5e = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_3d85cf60c9ee124fefb53846a38a7487 = $(`<div id="html_3d85cf60c9ee124fefb53846a38a7487" style="width: 100.0%; height: 100.0%;"><strong>Amsterdam Ave &amp; W 65 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_e9d6e5b0b327666188586a0b5ce6d97d.setContent(html_3d85cf60c9ee124fefb53846a38a7487);
+                var html_70d050c659eaf9341ae3a7b647a99bd0 = $(`<div id="html_70d050c659eaf9341ae3a7b647a99bd0" style="width: 100.0%; height: 100.0%;"><strong>Amsterdam Ave &amp; W 65 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_a7abccde17736dbf32633b3e396f0e5e.setContent(html_70d050c659eaf9341ae3a7b647a99bd0);
             
         
 
-        circle_marker_f121234b3b129162b06f846216123a28.bindPopup(popup_e9d6e5b0b327666188586a0b5ce6d97d)
+        circle_marker_4a9a1746542a72216e7fc8b4d420f7c7.bindPopup(popup_a7abccde17736dbf32633b3e396f0e5e)
         ;
 
         
     
     
-            circle_marker_f121234b3b129162b06f846216123a28.bindTooltip(
+            circle_marker_4a9a1746542a72216e7fc8b4d420f7c7.bindTooltip(
                 `<div>
                      Amsterdam Ave &amp; W 65 St | Bin
                  </div>`,
@@ -517,30 +517,30 @@
             );
         
     
-            var circle_marker_24e7649377899b50f5984be58b98c10d = L.circleMarker(
+            var circle_marker_f5c8d321e77be7f6832c753440447b3c = L.circleMarker(
                 [40.79530362, -73.97107264],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_c1b798fb295fb72e0db374adc437c5e3 = L.popup({
+        var popup_5cfd962d7971543e1fb92121582baec9 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_409133a1cc44c646ac1bbc7963dc8982 = $(`<div id="html_409133a1cc44c646ac1bbc7963dc8982" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 97 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_c1b798fb295fb72e0db374adc437c5e3.setContent(html_409133a1cc44c646ac1bbc7963dc8982);
+                var html_63dc086b3fa655ab2b0f3431b1a7221e = $(`<div id="html_63dc086b3fa655ab2b0f3431b1a7221e" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 97 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_5cfd962d7971543e1fb92121582baec9.setContent(html_63dc086b3fa655ab2b0f3431b1a7221e);
             
         
 
-        circle_marker_24e7649377899b50f5984be58b98c10d.bindPopup(popup_c1b798fb295fb72e0db374adc437c5e3)
+        circle_marker_f5c8d321e77be7f6832c753440447b3c.bindPopup(popup_5cfd962d7971543e1fb92121582baec9)
         ;
 
         
     
     
-            circle_marker_24e7649377899b50f5984be58b98c10d.bindTooltip(
+            circle_marker_f5c8d321e77be7f6832c753440447b3c.bindTooltip(
                 `<div>
                      Broadway &amp; W 97 St | Bin
                  </div>`,
@@ -550,30 +550,30 @@
             );
         
     
-            var circle_marker_37008db84d664d757ad68464fe756792 = L.circleMarker(
+            var circle_marker_7d0d4a7b9a7c721365db98464633b3b8 = L.circleMarker(
                 [40.78914316, -73.97035768],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_994719f78ca4264216f7e7bd775741f5 = L.popup({
+        var popup_4e9760765d56c169971c72d4f45e9783 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_49c1ccdc0a0f0559881d1f872b2bb386 = $(`<div id="html_49c1ccdc0a0f0559881d1f872b2bb386" style="width: 100.0%; height: 100.0%;"><strong>Columbus Ave &amp; W 90 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_994719f78ca4264216f7e7bd775741f5.setContent(html_49c1ccdc0a0f0559881d1f872b2bb386);
+                var html_4011d05888659757534926c6200cc83a = $(`<div id="html_4011d05888659757534926c6200cc83a" style="width: 100.0%; height: 100.0%;"><strong>Columbus Ave &amp; W 90 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_4e9760765d56c169971c72d4f45e9783.setContent(html_4011d05888659757534926c6200cc83a);
             
         
 
-        circle_marker_37008db84d664d757ad68464fe756792.bindPopup(popup_994719f78ca4264216f7e7bd775741f5)
+        circle_marker_7d0d4a7b9a7c721365db98464633b3b8.bindPopup(popup_4e9760765d56c169971c72d4f45e9783)
         ;
 
         
     
     
-            circle_marker_37008db84d664d757ad68464fe756792.bindTooltip(
+            circle_marker_7d0d4a7b9a7c721365db98464633b3b8.bindTooltip(
                 `<div>
                      Columbus Ave &amp; W 90 St | Bin
                  </div>`,
@@ -583,30 +583,30 @@
             );
         
     
-            var circle_marker_bd072757090c8b51ad7a4b0ca2929088 = L.circleMarker(
+            var circle_marker_5eaa42446da7250f2c5373ca0d44a8ef = L.circleMarker(
                 [40.80348382, -73.96686314],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_273b9045e5f88db916cb04bd96f82cbe = L.popup({
+        var popup_f00a7da6b55f10d016c877c9e769b7d2 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_198581e152ca5f21f6792c34911dc895 = $(`<div id="html_198581e152ca5f21f6792c34911dc895" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 109 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_273b9045e5f88db916cb04bd96f82cbe.setContent(html_198581e152ca5f21f6792c34911dc895);
+                var html_f2aa179b16a7b809f02f02506ff3c8d7 = $(`<div id="html_f2aa179b16a7b809f02f02506ff3c8d7" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 109 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_f00a7da6b55f10d016c877c9e769b7d2.setContent(html_f2aa179b16a7b809f02f02506ff3c8d7);
             
         
 
-        circle_marker_bd072757090c8b51ad7a4b0ca2929088.bindPopup(popup_273b9045e5f88db916cb04bd96f82cbe)
+        circle_marker_5eaa42446da7250f2c5373ca0d44a8ef.bindPopup(popup_f00a7da6b55f10d016c877c9e769b7d2)
         ;
 
         
     
     
-            circle_marker_bd072757090c8b51ad7a4b0ca2929088.bindTooltip(
+            circle_marker_5eaa42446da7250f2c5373ca0d44a8ef.bindTooltip(
                 `<div>
                      Broadway &amp; W 109 St | Bin
                  </div>`,
@@ -616,30 +616,30 @@
             );
         
     
-            var circle_marker_1b7d6fe64eeac25963008c7028e1ded8 = L.circleMarker(
+            var circle_marker_aad42365dc4d086e40b2bf079e34801a = L.circleMarker(
                 [40.76927318, -73.98478296],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_cfb40b1bf55b5248f3bec9f1024f1ce1 = L.popup({
+        var popup_4c60c347c80645ef49497eb51f280d71 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_764e563ec1fe76bded259d45d0ee8cb3 = $(`<div id="html_764e563ec1fe76bded259d45d0ee8cb3" style="width: 100.0%; height: 100.0%;"><strong>9th Ave &amp; West 59th Street</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_cfb40b1bf55b5248f3bec9f1024f1ce1.setContent(html_764e563ec1fe76bded259d45d0ee8cb3);
+                var html_9ec82dc6662d05bb88b3cce9d9953819 = $(`<div id="html_9ec82dc6662d05bb88b3cce9d9953819" style="width: 100.0%; height: 100.0%;"><strong>9th Ave &amp; West 59th Street</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_4c60c347c80645ef49497eb51f280d71.setContent(html_9ec82dc6662d05bb88b3cce9d9953819);
             
         
 
-        circle_marker_1b7d6fe64eeac25963008c7028e1ded8.bindPopup(popup_cfb40b1bf55b5248f3bec9f1024f1ce1)
+        circle_marker_aad42365dc4d086e40b2bf079e34801a.bindPopup(popup_4c60c347c80645ef49497eb51f280d71)
         ;
 
         
     
     
-            circle_marker_1b7d6fe64eeac25963008c7028e1ded8.bindTooltip(
+            circle_marker_aad42365dc4d086e40b2bf079e34801a.bindTooltip(
                 `<div>
                      9th Ave &amp; West 59th Street | Bin
                  </div>`,
@@ -649,30 +649,30 @@
             );
         
     
-            var circle_marker_91126316a031a0c0c0a9f265de598975 = L.circleMarker(
+            var circle_marker_318613675f7c3d96acca4073552e3748 = L.circleMarker(
                 [40.78957914, -73.97379657],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_af431f8bd2e181cb9718e20f8ad0d9c5 = L.popup({
+        var popup_6987c9cb128069a9d38791ea1257f4d2 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_4c5ea63f8cbf8782d63c081f0abad817 = $(`<div id="html_4c5ea63f8cbf8782d63c081f0abad817" style="width: 100.0%; height: 100.0%;"><strong>W 89 St &amp; Amsterdam Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_af431f8bd2e181cb9718e20f8ad0d9c5.setContent(html_4c5ea63f8cbf8782d63c081f0abad817);
+                var html_0b0820f88cce27ecac5e61a347d0ed35 = $(`<div id="html_0b0820f88cce27ecac5e61a347d0ed35" style="width: 100.0%; height: 100.0%;"><strong>W 89 St &amp; Amsterdam Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_6987c9cb128069a9d38791ea1257f4d2.setContent(html_0b0820f88cce27ecac5e61a347d0ed35);
             
         
 
-        circle_marker_91126316a031a0c0c0a9f265de598975.bindPopup(popup_af431f8bd2e181cb9718e20f8ad0d9c5)
+        circle_marker_318613675f7c3d96acca4073552e3748.bindPopup(popup_6987c9cb128069a9d38791ea1257f4d2)
         ;
 
         
     
     
-            circle_marker_91126316a031a0c0c0a9f265de598975.bindTooltip(
+            circle_marker_318613675f7c3d96acca4073552e3748.bindTooltip(
                 `<div>
                      W 89 St &amp; Amsterdam Ave | Bin
                  </div>`,
@@ -682,30 +682,30 @@
             );
         
     
-            var circle_marker_ad6ff582755b24de00eb17a8bc53b61f = L.circleMarker(
+            var circle_marker_1e2ab01a3374c16b6144dc0628e1cc2e = L.circleMarker(
                 [40.79525233, -73.97328626],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_cfdebdc5089a33be5c51e0fec7a6fe3c = L.popup({
+        var popup_fcb8077adfc0a5a73887066e10e67627 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_375b62ec28ca72219b102c7441f79fe8 = $(`<div id="html_375b62ec28ca72219b102c7441f79fe8" style="width: 100.0%; height: 100.0%;"><strong>W 96 St &amp; West End Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_cfdebdc5089a33be5c51e0fec7a6fe3c.setContent(html_375b62ec28ca72219b102c7441f79fe8);
+                var html_8e22424cc8b8f31a9f08ad742eb2f90c = $(`<div id="html_8e22424cc8b8f31a9f08ad742eb2f90c" style="width: 100.0%; height: 100.0%;"><strong>W 96 St &amp; West End Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_fcb8077adfc0a5a73887066e10e67627.setContent(html_8e22424cc8b8f31a9f08ad742eb2f90c);
             
         
 
-        circle_marker_ad6ff582755b24de00eb17a8bc53b61f.bindPopup(popup_cfdebdc5089a33be5c51e0fec7a6fe3c)
+        circle_marker_1e2ab01a3374c16b6144dc0628e1cc2e.bindPopup(popup_fcb8077adfc0a5a73887066e10e67627)
         ;
 
         
     
     
-            circle_marker_ad6ff582755b24de00eb17a8bc53b61f.bindTooltip(
+            circle_marker_1e2ab01a3374c16b6144dc0628e1cc2e.bindTooltip(
                 `<div>
                      W 96 St &amp; West End Ave | Bin
                  </div>`,
@@ -715,30 +715,30 @@
             );
         
     
-            var circle_marker_442877981b06f0dba5cdfb781bbe42e7 = L.circleMarker(
+            var circle_marker_562a8712f7f8bdd6d1c879e29f1decee = L.circleMarker(
                 [40.77113841, -73.98717945],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_9184635f37a2c423ee62344367264e9a = L.popup({
+        var popup_d394882231737e2f5e84e062c664e402 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_4d60424f8b0277e74ea1b0d8d03f1682 = $(`<div id="html_4d60424f8b0277e74ea1b0d8d03f1682" style="width: 100.0%; height: 100.0%;"><strong>W 60 St &amp; Amsterdam Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_9184635f37a2c423ee62344367264e9a.setContent(html_4d60424f8b0277e74ea1b0d8d03f1682);
+                var html_f36dfd067c32671868cc4079fdd484b8 = $(`<div id="html_f36dfd067c32671868cc4079fdd484b8" style="width: 100.0%; height: 100.0%;"><strong>W 60 St &amp; Amsterdam Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_d394882231737e2f5e84e062c664e402.setContent(html_f36dfd067c32671868cc4079fdd484b8);
             
         
 
-        circle_marker_442877981b06f0dba5cdfb781bbe42e7.bindPopup(popup_9184635f37a2c423ee62344367264e9a)
+        circle_marker_562a8712f7f8bdd6d1c879e29f1decee.bindPopup(popup_d394882231737e2f5e84e062c664e402)
         ;
 
         
     
     
-            circle_marker_442877981b06f0dba5cdfb781bbe42e7.bindTooltip(
+            circle_marker_562a8712f7f8bdd6d1c879e29f1decee.bindTooltip(
                 `<div>
                      W 60 St &amp; Amsterdam Ave | Bin
                  </div>`,
@@ -748,30 +748,30 @@
             );
         
     
-            var circle_marker_a1311fa5ac019694fe78f5673fe00f68 = L.circleMarker(
+            var circle_marker_34f7c4aa3f1b9bcfbfee3078fc3eeb7c = L.circleMarker(
                 [40.78070495, -73.97665659],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_912b3c91fd085f7149ae8c458a8b8b85 = L.popup({
+        var popup_c83264db59b67af4981b4ee6773d9737 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_4b584a39223d9c5952f793ce9f1161dc = $(`<div id="html_4b584a39223d9c5952f793ce9f1161dc" style="width: 100.0%; height: 100.0%;"><strong>W 77 St &amp; Columbus Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_912b3c91fd085f7149ae8c458a8b8b85.setContent(html_4b584a39223d9c5952f793ce9f1161dc);
+                var html_17a43f4f7b713a1d344b0ead533edc80 = $(`<div id="html_17a43f4f7b713a1d344b0ead533edc80" style="width: 100.0%; height: 100.0%;"><strong>W 77 St &amp; Columbus Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_c83264db59b67af4981b4ee6773d9737.setContent(html_17a43f4f7b713a1d344b0ead533edc80);
             
         
 
-        circle_marker_a1311fa5ac019694fe78f5673fe00f68.bindPopup(popup_912b3c91fd085f7149ae8c458a8b8b85)
+        circle_marker_34f7c4aa3f1b9bcfbfee3078fc3eeb7c.bindPopup(popup_c83264db59b67af4981b4ee6773d9737)
         ;
 
         
     
     
-            circle_marker_a1311fa5ac019694fe78f5673fe00f68.bindTooltip(
+            circle_marker_34f7c4aa3f1b9bcfbfee3078fc3eeb7c.bindTooltip(
                 `<div>
                      W 77 St &amp; Columbus Ave | Bin
                  </div>`,
@@ -781,30 +781,30 @@
             );
         
     
-            var circle_marker_8c8d0e7696b6e03c1a3a3893c94d23b7 = L.circleMarker(
+            var circle_marker_a03734fa44d1befa6502407fc3c6d1fb = L.circleMarker(
                 [40.771632790925, -73.99045978393],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_beb13267b1741bcd240f182d41217ffb = L.popup({
+        var popup_bc14b2f424993b3c405e87f946f4a56e = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_55561543e84642210600a1f2e0ef0b0d = $(`<div id="html_55561543e84642210600a1f2e0ef0b0d" style="width: 100.0%; height: 100.0%;"><strong>West End Ave &amp; W 59 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_beb13267b1741bcd240f182d41217ffb.setContent(html_55561543e84642210600a1f2e0ef0b0d);
+                var html_9e5b77e0e9b6474b830cd51c7dff9f12 = $(`<div id="html_9e5b77e0e9b6474b830cd51c7dff9f12" style="width: 100.0%; height: 100.0%;"><strong>West End Ave &amp; W 59 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_bc14b2f424993b3c405e87f946f4a56e.setContent(html_9e5b77e0e9b6474b830cd51c7dff9f12);
             
         
 
-        circle_marker_8c8d0e7696b6e03c1a3a3893c94d23b7.bindPopup(popup_beb13267b1741bcd240f182d41217ffb)
+        circle_marker_a03734fa44d1befa6502407fc3c6d1fb.bindPopup(popup_bc14b2f424993b3c405e87f946f4a56e)
         ;
 
         
     
     
-            circle_marker_8c8d0e7696b6e03c1a3a3893c94d23b7.bindTooltip(
+            circle_marker_a03734fa44d1befa6502407fc3c6d1fb.bindTooltip(
                 `<div>
                      West End Ave &amp; W 59 St | Bin
                  </div>`,
@@ -814,30 +814,30 @@
             );
         
     
-            var circle_marker_9372381625f7795ba6f73cf244f14f4d = L.circleMarker(
+            var circle_marker_60aa7e37d09b05bda0531c31a0a3541e = L.circleMarker(
                 [40.77611866, -73.97994637],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_aaa29aac8a17d252e245d51ff6f9f202 = L.popup({
+        var popup_6190511ae403563f4c212e03af5a4468 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_d3d1b3e1c327a09de8400f8d37601aec = $(`<div id="html_d3d1b3e1c327a09de8400f8d37601aec" style="width: 100.0%; height: 100.0%;"><strong>Columbus Ave &amp; 70th Street</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_aaa29aac8a17d252e245d51ff6f9f202.setContent(html_d3d1b3e1c327a09de8400f8d37601aec);
+                var html_ec36f7ca02e7c790c6907fe81d12548b = $(`<div id="html_ec36f7ca02e7c790c6907fe81d12548b" style="width: 100.0%; height: 100.0%;"><strong>Columbus Ave &amp; 70th Street</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_6190511ae403563f4c212e03af5a4468.setContent(html_ec36f7ca02e7c790c6907fe81d12548b);
             
         
 
-        circle_marker_9372381625f7795ba6f73cf244f14f4d.bindPopup(popup_aaa29aac8a17d252e245d51ff6f9f202)
+        circle_marker_60aa7e37d09b05bda0531c31a0a3541e.bindPopup(popup_6190511ae403563f4c212e03af5a4468)
         ;
 
         
     
     
-            circle_marker_9372381625f7795ba6f73cf244f14f4d.bindTooltip(
+            circle_marker_60aa7e37d09b05bda0531c31a0a3541e.bindTooltip(
                 `<div>
                      Columbus Ave &amp; 70th Street | Bin
                  </div>`,
@@ -847,30 +847,30 @@
             );
         
     
-            var circle_marker_ae2572d717be2c11c320ca8c6e2786f3 = L.circleMarker(
+            var circle_marker_acf69f924d4f3662a433812a7f2f37a5 = L.circleMarker(
                 [40.78520105, -73.97335456],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_53c7a0a306b47fdf38f2de7fd9ba280f = L.popup({
+        var popup_3356429367ca7555be12f6164f11bf89 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_26f6c63e6a4783e4acdd2c9b1507fadc = $(`<div id="html_26f6c63e6a4783e4acdd2c9b1507fadc" style="width: 100.0%; height: 100.0%;"><strong>W 84 St &amp; Columbus Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_53c7a0a306b47fdf38f2de7fd9ba280f.setContent(html_26f6c63e6a4783e4acdd2c9b1507fadc);
+                var html_fddf5b2e22ec60d231f2e6b6870eec71 = $(`<div id="html_fddf5b2e22ec60d231f2e6b6870eec71" style="width: 100.0%; height: 100.0%;"><strong>W 84 St &amp; Columbus Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_3356429367ca7555be12f6164f11bf89.setContent(html_fddf5b2e22ec60d231f2e6b6870eec71);
             
         
 
-        circle_marker_ae2572d717be2c11c320ca8c6e2786f3.bindPopup(popup_53c7a0a306b47fdf38f2de7fd9ba280f)
+        circle_marker_acf69f924d4f3662a433812a7f2f37a5.bindPopup(popup_3356429367ca7555be12f6164f11bf89)
         ;
 
         
     
     
-            circle_marker_ae2572d717be2c11c320ca8c6e2786f3.bindTooltip(
+            circle_marker_acf69f924d4f3662a433812a7f2f37a5.bindTooltip(
                 `<div>
                      W 84 St &amp; Columbus Ave | Bin
                  </div>`,
@@ -880,30 +880,30 @@
             );
         
     
-            var circle_marker_88cb1283a401ba4e4a560da364b28b02 = L.circleMarker(
+            var circle_marker_13791a9c2c4d84a082484a0c25a04415 = L.circleMarker(
                 [40.78664183, -73.96841286],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_27a01f9f09293e19c33c429b39760cbf = L.popup({
+        var popup_d086890817cf521038f43ae7cdb9e7e7 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_f84c50407a8a1a25d36089b6136a19c6 = $(`<div id="html_f84c50407a8a1a25d36089b6136a19c6" style="width: 100.0%; height: 100.0%;"><strong>W 88 St &amp; Central Park W</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_27a01f9f09293e19c33c429b39760cbf.setContent(html_f84c50407a8a1a25d36089b6136a19c6);
+                var html_cae29cde76d1e7f021c8e5afe2ca5328 = $(`<div id="html_cae29cde76d1e7f021c8e5afe2ca5328" style="width: 100.0%; height: 100.0%;"><strong>W 88 St &amp; Central Park W</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_d086890817cf521038f43ae7cdb9e7e7.setContent(html_cae29cde76d1e7f021c8e5afe2ca5328);
             
         
 
-        circle_marker_88cb1283a401ba4e4a560da364b28b02.bindPopup(popup_27a01f9f09293e19c33c429b39760cbf)
+        circle_marker_13791a9c2c4d84a082484a0c25a04415.bindPopup(popup_d086890817cf521038f43ae7cdb9e7e7)
         ;
 
         
     
     
-            circle_marker_88cb1283a401ba4e4a560da364b28b02.bindTooltip(
+            circle_marker_13791a9c2c4d84a082484a0c25a04415.bindTooltip(
                 `<div>
                      W 88 St &amp; Central Park W | Bin
                  </div>`,
@@ -913,30 +913,30 @@
             );
         
     
-            var circle_marker_7b4bbee225950e6a139fa0ef6b160037 = L.circleMarker(
+            var circle_marker_22903e985d70ad24c144c4e386799f39 = L.circleMarker(
                 [40.79097092, -73.9727667],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_4e2cf4dbeecd49a2c43b1640502b2db7 = L.popup({
+        var popup_04d0ad11fbb9bd9b0fd60e6258d12f98 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_0d3cc83fcee9ba0b1037e2b85b258fd0 = $(`<div id="html_0d3cc83fcee9ba0b1037e2b85b258fd0" style="width: 100.0%; height: 100.0%;"><strong>W 91 St &amp; Amsterdam Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_4e2cf4dbeecd49a2c43b1640502b2db7.setContent(html_0d3cc83fcee9ba0b1037e2b85b258fd0);
+                var html_12c649c85ead7f2169331eb1dbdfdb2b = $(`<div id="html_12c649c85ead7f2169331eb1dbdfdb2b" style="width: 100.0%; height: 100.0%;"><strong>W 91 St &amp; Amsterdam Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_04d0ad11fbb9bd9b0fd60e6258d12f98.setContent(html_12c649c85ead7f2169331eb1dbdfdb2b);
             
         
 
-        circle_marker_7b4bbee225950e6a139fa0ef6b160037.bindPopup(popup_4e2cf4dbeecd49a2c43b1640502b2db7)
+        circle_marker_22903e985d70ad24c144c4e386799f39.bindPopup(popup_04d0ad11fbb9bd9b0fd60e6258d12f98)
         ;
 
         
     
     
-            circle_marker_7b4bbee225950e6a139fa0ef6b160037.bindTooltip(
+            circle_marker_22903e985d70ad24c144c4e386799f39.bindTooltip(
                 `<div>
                      W 91 St &amp; Amsterdam Ave | Bin
                  </div>`,
@@ -946,30 +946,30 @@
             );
         
     
-            var circle_marker_ff213f23237a85b010ee02ba4f270350 = L.circleMarker(
+            var circle_marker_8bb3da74b443b9b7a595dd942d31719d = L.circleMarker(
                 [40.77844967, -73.98593115],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_5a4384ccae69ed6bff77f911d9306219 = L.popup({
+        var popup_727c0697eabe00f1702ac60c3809f2da = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_a66cf44b3eb22192856e61eba32855c7 = $(`<div id="html_a66cf44b3eb22192856e61eba32855c7" style="width: 100.0%; height: 100.0%;"><strong>West End Ave &amp; W 70 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_5a4384ccae69ed6bff77f911d9306219.setContent(html_a66cf44b3eb22192856e61eba32855c7);
+                var html_5bffce24b50d61f268fa3e39a3b9b499 = $(`<div id="html_5bffce24b50d61f268fa3e39a3b9b499" style="width: 100.0%; height: 100.0%;"><strong>West End Ave &amp; W 70 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_727c0697eabe00f1702ac60c3809f2da.setContent(html_5bffce24b50d61f268fa3e39a3b9b499);
             
         
 
-        circle_marker_ff213f23237a85b010ee02ba4f270350.bindPopup(popup_5a4384ccae69ed6bff77f911d9306219)
+        circle_marker_8bb3da74b443b9b7a595dd942d31719d.bindPopup(popup_727c0697eabe00f1702ac60c3809f2da)
         ;
 
         
     
     
-            circle_marker_ff213f23237a85b010ee02ba4f270350.bindTooltip(
+            circle_marker_8bb3da74b443b9b7a595dd942d31719d.bindTooltip(
                 `<div>
                      West End Ave &amp; W 70 St | Bin
                  </div>`,
@@ -979,30 +979,30 @@
             );
         
     
-            var circle_marker_c617775d468e3eaba6ad2369c3aaf94d = L.circleMarker(
+            var circle_marker_6dbb8035159d6fe7e5c3c2ea5fb66d26 = L.circleMarker(
                 [40.78693626, -73.97570673],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_7744bc6985d28af430019bfd5b327461 = L.popup({
+        var popup_6ff1ce19801dcc62ba55b2447c7ee944 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_dccdad17aac8a03084127257920a28d1 = $(`<div id="html_dccdad17aac8a03084127257920a28d1" style="width: 100.0%; height: 100.0%;"><strong>Amsterdam Ave &amp; W 85 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_7744bc6985d28af430019bfd5b327461.setContent(html_dccdad17aac8a03084127257920a28d1);
+                var html_ac49ced4438387ea8996134af6adbb96 = $(`<div id="html_ac49ced4438387ea8996134af6adbb96" style="width: 100.0%; height: 100.0%;"><strong>Amsterdam Ave &amp; W 85 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_6ff1ce19801dcc62ba55b2447c7ee944.setContent(html_ac49ced4438387ea8996134af6adbb96);
             
         
 
-        circle_marker_c617775d468e3eaba6ad2369c3aaf94d.bindPopup(popup_7744bc6985d28af430019bfd5b327461)
+        circle_marker_6dbb8035159d6fe7e5c3c2ea5fb66d26.bindPopup(popup_6ff1ce19801dcc62ba55b2447c7ee944)
         ;
 
         
     
     
-            circle_marker_c617775d468e3eaba6ad2369c3aaf94d.bindTooltip(
+            circle_marker_6dbb8035159d6fe7e5c3c2ea5fb66d26.bindTooltip(
                 `<div>
                      Amsterdam Ave &amp; W 85 St | Bin
                  </div>`,
@@ -1012,30 +1012,30 @@
             );
         
     
-            var circle_marker_b2a79972f7b58b3f38ecfd37dd92c14a = L.circleMarker(
+            var circle_marker_52b7d442e20aa61af4b9f76fbfed1e15 = L.circleMarker(
                 [40.78189489, -73.97906582],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_80fab5f4125dc3cc679111fb7aed73f9 = L.popup({
+        var popup_04908103ad27788656074a5ed7680d11 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_b61e938fd0be9a495bd1a2501c8c131e = $(`<div id="html_b61e938fd0be9a495bd1a2501c8c131e" style="width: 100.0%; height: 100.0%;"><strong>W 77 St &amp; Amsterdam Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_80fab5f4125dc3cc679111fb7aed73f9.setContent(html_b61e938fd0be9a495bd1a2501c8c131e);
+                var html_2ed5850ae2a15e843e433a702035f8e6 = $(`<div id="html_2ed5850ae2a15e843e433a702035f8e6" style="width: 100.0%; height: 100.0%;"><strong>W 77 St &amp; Amsterdam Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_04908103ad27788656074a5ed7680d11.setContent(html_2ed5850ae2a15e843e433a702035f8e6);
             
         
 
-        circle_marker_b2a79972f7b58b3f38ecfd37dd92c14a.bindPopup(popup_80fab5f4125dc3cc679111fb7aed73f9)
+        circle_marker_52b7d442e20aa61af4b9f76fbfed1e15.bindPopup(popup_04908103ad27788656074a5ed7680d11)
         ;
 
         
     
     
-            circle_marker_b2a79972f7b58b3f38ecfd37dd92c14a.bindTooltip(
+            circle_marker_52b7d442e20aa61af4b9f76fbfed1e15.bindTooltip(
                 `<div>
                      W 77 St &amp; Amsterdam Ave | Bin
                  </div>`,
@@ -1045,30 +1045,30 @@
             );
         
     
-            var circle_marker_e3ff2d36e956c0c872eba81d37c6a610 = L.circleMarker(
+            var circle_marker_151a32565a0f3b31790b13cd219906fc = L.circleMarker(
                 [40.78510401807, -73.976896020573],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_72c1646d54aa01e49f03282c6d17bc01 = L.popup({
+        var popup_b71f90aa148939c1df31412be8f8d1c4 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_1ca4a628db790f427ccb658cf8541a38 = $(`<div id="html_1ca4a628db790f427ccb658cf8541a38" style="width: 100.0%; height: 100.0%;"><strong>Amsterdam Ave &amp; W 82 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_72c1646d54aa01e49f03282c6d17bc01.setContent(html_1ca4a628db790f427ccb658cf8541a38);
+                var html_99bab8aad3757768cd2b8c6364141026 = $(`<div id="html_99bab8aad3757768cd2b8c6364141026" style="width: 100.0%; height: 100.0%;"><strong>Amsterdam Ave &amp; W 82 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_b71f90aa148939c1df31412be8f8d1c4.setContent(html_99bab8aad3757768cd2b8c6364141026);
             
         
 
-        circle_marker_e3ff2d36e956c0c872eba81d37c6a610.bindPopup(popup_72c1646d54aa01e49f03282c6d17bc01)
+        circle_marker_151a32565a0f3b31790b13cd219906fc.bindPopup(popup_b71f90aa148939c1df31412be8f8d1c4)
         ;
 
         
     
     
-            circle_marker_e3ff2d36e956c0c872eba81d37c6a610.bindTooltip(
+            circle_marker_151a32565a0f3b31790b13cd219906fc.bindTooltip(
                 `<div>
                      Amsterdam Ave &amp; W 82 St | Bin
                  </div>`,
@@ -1078,30 +1078,30 @@
             );
         
     
-            var circle_marker_584a272feb5db252818a87cd309bbc38 = L.circleMarker(
+            var circle_marker_10da07afbb3abc1685b2e368c36912a3 = L.circleMarker(
                 [40.77068591, -73.98008527],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_eabfaceb2eb3bddc4593d215f9a209f8 = L.popup({
+        var popup_7500e42119796c0524437689b14dc95a = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_49f0c2f7bcf0672a94a9fa8a76ec6682 = $(`<div id="html_49f0c2f7bcf0672a94a9fa8a76ec6682" style="width: 100.0%; height: 100.0%;"><strong>W 63 St &amp; Central Park W</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_eabfaceb2eb3bddc4593d215f9a209f8.setContent(html_49f0c2f7bcf0672a94a9fa8a76ec6682);
+                var html_b43933234941d4f900d4cef701ada5d4 = $(`<div id="html_b43933234941d4f900d4cef701ada5d4" style="width: 100.0%; height: 100.0%;"><strong>W 63 St &amp; Central Park W</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_7500e42119796c0524437689b14dc95a.setContent(html_b43933234941d4f900d4cef701ada5d4);
             
         
 
-        circle_marker_584a272feb5db252818a87cd309bbc38.bindPopup(popup_eabfaceb2eb3bddc4593d215f9a209f8)
+        circle_marker_10da07afbb3abc1685b2e368c36912a3.bindPopup(popup_7500e42119796c0524437689b14dc95a)
         ;
 
         
     
     
-            circle_marker_584a272feb5db252818a87cd309bbc38.bindTooltip(
+            circle_marker_10da07afbb3abc1685b2e368c36912a3.bindTooltip(
                 `<div>
                      W 63 St &amp; Central Park W | Bin
                  </div>`,
@@ -1111,30 +1111,30 @@
             );
         
     
-            var circle_marker_c8979f933244c42e498e7b7144b6b598 = L.circleMarker(
+            var circle_marker_a51d0d7867e8fccdebb350d7ab8d5838 = L.circleMarker(
                 [40.77970216, -73.98189624],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_50973b5f6e456b9a2da653b0cec7263a = L.popup({
+        var popup_86459f651209885e6ceba235133e4d5f = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_beb15c3fe82d39386c6498807760cd4f = $(`<div id="html_beb15c3fe82d39386c6498807760cd4f" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 73 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_50973b5f6e456b9a2da653b0cec7263a.setContent(html_beb15c3fe82d39386c6498807760cd4f);
+                var html_446c7dba72d7c6ae150d8025c64d3e4a = $(`<div id="html_446c7dba72d7c6ae150d8025c64d3e4a" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 73 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_86459f651209885e6ceba235133e4d5f.setContent(html_446c7dba72d7c6ae150d8025c64d3e4a);
             
         
 
-        circle_marker_c8979f933244c42e498e7b7144b6b598.bindPopup(popup_50973b5f6e456b9a2da653b0cec7263a)
+        circle_marker_a51d0d7867e8fccdebb350d7ab8d5838.bindPopup(popup_86459f651209885e6ceba235133e4d5f)
         ;
 
         
     
     
-            circle_marker_c8979f933244c42e498e7b7144b6b598.bindTooltip(
+            circle_marker_a51d0d7867e8fccdebb350d7ab8d5838.bindTooltip(
                 `<div>
                      Broadway &amp; W 73 St | Bin
                  </div>`,
@@ -1144,30 +1144,30 @@
             );
         
     
-            var circle_marker_be8d77f6a212b8cdf0ae3021b52c7569 = L.circleMarker(
+            var circle_marker_b325926cfdffe0ee5e5978c47d23e98a = L.circleMarker(
                 [40.78907737, -73.97608351],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_71af739f7e18c97ca7196b6964bef714 = L.popup({
+        var popup_cb795554dac340a43f02d9d46d57f7ca = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_de5301b8b4788dbf5dc66f3743248436 = $(`<div id="html_de5301b8b4788dbf5dc66f3743248436" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 87 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_71af739f7e18c97ca7196b6964bef714.setContent(html_de5301b8b4788dbf5dc66f3743248436);
+                var html_55b028ea49e77779296c4deac58b733e = $(`<div id="html_55b028ea49e77779296c4deac58b733e" style="width: 100.0%; height: 100.0%;"><strong>Broadway &amp; W 87 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_cb795554dac340a43f02d9d46d57f7ca.setContent(html_55b028ea49e77779296c4deac58b733e);
             
         
 
-        circle_marker_be8d77f6a212b8cdf0ae3021b52c7569.bindPopup(popup_71af739f7e18c97ca7196b6964bef714)
+        circle_marker_b325926cfdffe0ee5e5978c47d23e98a.bindPopup(popup_cb795554dac340a43f02d9d46d57f7ca)
         ;
 
         
     
     
-            circle_marker_be8d77f6a212b8cdf0ae3021b52c7569.bindTooltip(
+            circle_marker_b325926cfdffe0ee5e5978c47d23e98a.bindTooltip(
                 `<div>
                      Broadway &amp; W 87 St | Bin
                  </div>`,
@@ -1177,30 +1177,30 @@
             );
         
     
-            var circle_marker_4fd65588aafdc2bd02f3e6a4d58127fe = L.circleMarker(
+            var circle_marker_6f9b0caf9a129eb7d6ceecc6e049bbdd = L.circleMarker(
                 [40.78596764, -73.9786452],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_a07bc15acb79f0f5506a41236f7fd153 = L.popup({
+        var popup_e27cfda60f4586ce5a728bef2e8c8599 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_8f0521cf198abc62f5e73249a471bef6 = $(`<div id="html_8f0521cf198abc62f5e73249a471bef6" style="width: 100.0%; height: 100.0%;"><strong>W 82 St &amp; Broadway</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_a07bc15acb79f0f5506a41236f7fd153.setContent(html_8f0521cf198abc62f5e73249a471bef6);
+                var html_6649a558ecdfacb4e35d233e57cba2e8 = $(`<div id="html_6649a558ecdfacb4e35d233e57cba2e8" style="width: 100.0%; height: 100.0%;"><strong>W 82 St &amp; Broadway</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_e27cfda60f4586ce5a728bef2e8c8599.setContent(html_6649a558ecdfacb4e35d233e57cba2e8);
             
         
 
-        circle_marker_4fd65588aafdc2bd02f3e6a4d58127fe.bindPopup(popup_a07bc15acb79f0f5506a41236f7fd153)
+        circle_marker_6f9b0caf9a129eb7d6ceecc6e049bbdd.bindPopup(popup_e27cfda60f4586ce5a728bef2e8c8599)
         ;
 
         
     
     
-            circle_marker_4fd65588aafdc2bd02f3e6a4d58127fe.bindTooltip(
+            circle_marker_6f9b0caf9a129eb7d6ceecc6e049bbdd.bindTooltip(
                 `<div>
                      W 82 St &amp; Broadway | Bin
                  </div>`,
@@ -1210,30 +1210,30 @@
             );
         
     
-            var circle_marker_c8badf52b9a9c13dd94ea6dcf0569cfd = L.circleMarker(
+            var circle_marker_5df053d50def942657a9b2f64945b234 = L.circleMarker(
                 [40.7909141, -73.96910424],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_9c5533d107aead811d6ba56c54ecf437 = L.popup({
+        var popup_74cd361500241b7a8f125562fe90856e = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_0f05383b7bcebdf2b5ada17e0f7660ad = $(`<div id="html_0f05383b7bcebdf2b5ada17e0f7660ad" style="width: 100.0%; height: 100.0%;"><strong>W 93 St &amp; Columbus Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_9c5533d107aead811d6ba56c54ecf437.setContent(html_0f05383b7bcebdf2b5ada17e0f7660ad);
+                var html_5c9596804a36e2bb87a2c7294e0b2b42 = $(`<div id="html_5c9596804a36e2bb87a2c7294e0b2b42" style="width: 100.0%; height: 100.0%;"><strong>W 93 St &amp; Columbus Ave</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_74cd361500241b7a8f125562fe90856e.setContent(html_5c9596804a36e2bb87a2c7294e0b2b42);
             
         
 
-        circle_marker_c8badf52b9a9c13dd94ea6dcf0569cfd.bindPopup(popup_9c5533d107aead811d6ba56c54ecf437)
+        circle_marker_5df053d50def942657a9b2f64945b234.bindPopup(popup_74cd361500241b7a8f125562fe90856e)
         ;
 
         
     
     
-            circle_marker_c8badf52b9a9c13dd94ea6dcf0569cfd.bindTooltip(
+            circle_marker_5df053d50def942657a9b2f64945b234.bindTooltip(
                 `<div>
                      W 93 St &amp; Columbus Ave | Bin
                  </div>`,
@@ -1243,30 +1243,30 @@
             );
         
     
-            var circle_marker_2a5ecaeab5ad40a8a898b4865bf67d21 = L.circleMarker(
+            var circle_marker_054104ad3995ac722f1edf4c76b2bd83 = L.circleMarker(
                 [40.77519164, -73.98753544],
                 {"bubblingMouseEvents": true, "color": "#f28e2b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#f28e2b", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
-            ).addTo(feature_group_63e67d34c2e04e0d167e74d6bb8faf78);
+            ).addTo(feature_group_fa603d4ce55eb4b63ea05261b7adfa81);
         
     
-        var popup_b2a9429bfb183d030e27caf0f52a614d = L.popup({
+        var popup_9f2d4e0ccfaed730d4e266e4e51b5b97 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_7bb8132c28ba75a8a176a600e5611e99 = $(`<div id="html_7bb8132c28ba75a8a176a600e5611e99" style="width: 100.0%; height: 100.0%;"><strong>West End Ave &amp; W 65 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
-                popup_b2a9429bfb183d030e27caf0f52a614d.setContent(html_7bb8132c28ba75a8a176a600e5611e99);
+                var html_5ec4201ffb4dd3d018281a6598711f46 = $(`<div id="html_5ec4201ffb4dd3d018281a6598711f46" style="width: 100.0%; height: 100.0%;"><strong>West End Ave &amp; W 65 St</strong><br>Type: Bin<br>Notes: Download the app to access bins. Accepts all food scraps, including meat and dairy. Do not leave food scraps outside of bin!<br>Access: 24/7 (app required)</div>`)[0];
+                popup_9f2d4e0ccfaed730d4e266e4e51b5b97.setContent(html_5ec4201ffb4dd3d018281a6598711f46);
             
         
 
-        circle_marker_2a5ecaeab5ad40a8a898b4865bf67d21.bindPopup(popup_b2a9429bfb183d030e27caf0f52a614d)
+        circle_marker_054104ad3995ac722f1edf4c76b2bd83.bindPopup(popup_9f2d4e0ccfaed730d4e266e4e51b5b97)
         ;
 
         
     
     
-            circle_marker_2a5ecaeab5ad40a8a898b4865bf67d21.bindTooltip(
+            circle_marker_054104ad3995ac722f1edf4c76b2bd83.bindTooltip(
                 `<div>
                      West End Ave &amp; W 65 St | Bin
                  </div>`,
@@ -1276,131 +1276,23 @@
             );
         
     
-            feature_group_63e67d34c2e04e0d167e74d6bb8faf78.addTo(map_f4aa8a348a1b40849bbabe005b2d5d16);
+            feature_group_fa603d4ce55eb4b63ea05261b7adfa81.addTo(map_d26e7e6d2dc90341942d5c3037f06184);
         
     
-            var feature_group_92013df55156688863ff1b3740c69ac8 = L.featureGroup(
+            var feature_group_b95222e3d5edde2863bf4f9e35e98875 = L.featureGroup(
                 {
 }
             );
         
     
-            var marker_635f3af69bbe2c62505b454cccf50692 = L.marker(
-                [40.773404, -73.981848],
-                {
-}
-            ).addTo(feature_group_92013df55156688863ff1b3740c69ac8);
-        
-    
-            var div_icon_c0d3e012364b551ddb956d4ffee07d2b = L.divIcon({
-  "html": "\u003cdiv style=\"width:18px;height:18px;background:white;border:1px solid #2471a3;border-radius:50%;display:flex;align-items:center;justify-content:center;\"\u003e\u003ci class=\"fa-solid fa-leaf\" style=\"color:#2471a3;font-size:11px;\"\u003e\u003c/i\u003e\u003c/div\u003e",
-  "iconSize": [18, 18],
-  "iconAnchor": [9, 9],
-  "className": "empty",
-});
-        
-    
-        var popup_61290dd8109e86745efa78617c20cd89 = L.popup({
-  "maxWidth": 350,
-});
-
-        
-            
-                var html_ae0794be35643dd83098c246e1119ec4 = $(`<div id="html_ae0794be35643dd83098c246e1119ec4" style="width: 100.0%; height: 100.0%;"><strong>Tucker Square Thursday Greenmarket</strong><br>Type: Drop-off Site<br>Open months: Year Round<br>Open days and hours: Thursday (Start Time: 8:00 AM - End Time:  11:00 AM)</div>`)[0];
-                popup_61290dd8109e86745efa78617c20cd89.setContent(html_ae0794be35643dd83098c246e1119ec4);
-            
-        
-
-        marker_635f3af69bbe2c62505b454cccf50692.bindPopup(popup_61290dd8109e86745efa78617c20cd89)
-        ;
-
-        
-    
-    
-            marker_635f3af69bbe2c62505b454cccf50692.bindTooltip(
-                `<div>
-                     Tucker Square Thursday Greenmarket | Drop-off Site
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                {
-                    const element = marker_635f3af69bbe2c62505b454cccf50692.getElement();
-                    if (element) {
-                        element.style.width = "";
-                        element.style.height = "";
-                        element.style.marginLeft = "";
-                        element.style.marginTop = "";
-                    }
-                }
-                marker_635f3af69bbe2c62505b454cccf50692.setIcon(div_icon_c0d3e012364b551ddb956d4ffee07d2b);
-            
-    
-            var marker_f2c2704bcbca346f36f79546b05832f6 = L.marker(
-                [40.780087, -73.974657],
-                {
-}
-            ).addTo(feature_group_92013df55156688863ff1b3740c69ac8);
-        
-    
-            var div_icon_2ce6e61952e5a907d98b62dc6a3e0838 = L.divIcon({
-  "html": "\u003cdiv style=\"width:18px;height:18px;background:white;border:1px solid #2471a3;border-radius:50%;display:flex;align-items:center;justify-content:center;\"\u003e\u003ci class=\"fa-solid fa-leaf\" style=\"color:#2471a3;font-size:11px;\"\u003e\u003c/i\u003e\u003c/div\u003e",
-  "iconSize": [18, 18],
-  "iconAnchor": [9, 9],
-  "className": "empty",
-});
-        
-    
-        var popup_e77a54e5513d653788ff77f4696d39f5 = L.popup({
-  "maxWidth": 350,
-});
-
-        
-            
-                var html_5e1789bbb3de23e5e37d94e72beeafa7 = $(`<div id="html_5e1789bbb3de23e5e37d94e72beeafa7" style="width: 100.0%; height: 100.0%;"><strong>79th St. Greenmarket</strong><br>Type: Drop-off Site<br>Open months: Year Round<br>Open days and hours: Sunday (Start Time: 9:00 AM - End Time:  3:00 PM)</div>`)[0];
-                popup_e77a54e5513d653788ff77f4696d39f5.setContent(html_5e1789bbb3de23e5e37d94e72beeafa7);
-            
-        
-
-        marker_f2c2704bcbca346f36f79546b05832f6.bindPopup(popup_e77a54e5513d653788ff77f4696d39f5)
-        ;
-
-        
-    
-    
-            marker_f2c2704bcbca346f36f79546b05832f6.bindTooltip(
-                `<div>
-                     79th St. Greenmarket | Drop-off Site
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                {
-                    const element = marker_f2c2704bcbca346f36f79546b05832f6.getElement();
-                    if (element) {
-                        element.style.width = "";
-                        element.style.height = "";
-                        element.style.marginLeft = "";
-                        element.style.marginTop = "";
-                    }
-                }
-                marker_f2c2704bcbca346f36f79546b05832f6.setIcon(div_icon_2ce6e61952e5a907d98b62dc6a3e0838);
-            
-    
-            var marker_8450bc7a1f00c52f3f35a1ae443ad341 = L.marker(
+            var marker_8d266c9dcb6a799cc817bb963cf4e81d = L.marker(
                 [40.78951562, -73.9716111],
                 {
 }
-            ).addTo(feature_group_92013df55156688863ff1b3740c69ac8);
+            ).addTo(feature_group_b95222e3d5edde2863bf4f9e35e98875);
         
     
-            var div_icon_e59a5ae47e3329008b9ea80acfec6b9d = L.divIcon({
+            var div_icon_cd192fae97062fdd394519e0c99b1d90 = L.divIcon({
   "html": "\u003cdiv style=\"width:18px;height:18px;background:white;border:1px solid #2471a3;border-radius:50%;display:flex;align-items:center;justify-content:center;\"\u003e\u003ci class=\"fa-solid fa-leaf\" style=\"color:#2471a3;font-size:11px;\"\u003e\u003c/i\u003e\u003c/div\u003e",
   "iconSize": [18, 18],
   "iconAnchor": [9, 9],
@@ -1408,24 +1300,24 @@
 });
         
     
-        var popup_ebcdbf701d2def807cef5ce680d81283 = L.popup({
+        var popup_62fe936b5b18fc9ef44cf9f79694f1e4 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_f127c01a9e12a02344b81865c72fc87e = $(`<div id="html_f127c01a9e12a02344b81865c72fc87e" style="width: 100.0%; height: 100.0%;"><strong>West Side Community Garden</strong><br>Type: Drop-off Site<br>Notes: Receptacles are placed outside the West Side Community Garden gate. No rice, bread, pasta, and grains. The drop-off will be closed during inclement weather including rain and snow.<br>Open months: Year Round<br>Open days and hours: Sundays (Start Time: 11:00 AM - End Time:  12:00 PM)</div>`)[0];
-                popup_ebcdbf701d2def807cef5ce680d81283.setContent(html_f127c01a9e12a02344b81865c72fc87e);
+                var html_9c81f3bcd7928a743b4968a23b80a577 = $(`<div id="html_9c81f3bcd7928a743b4968a23b80a577" style="width: 100.0%; height: 100.0%;"><strong>West Side Community Garden</strong><br>Type: Drop-off Site<br>Notes: Receptacles are placed outside the West Side Community Garden gate. No rice, bread, pasta, and grains. The drop-off will be closed during inclement weather including rain and snow.<br>Open months: Year Round<br>Open days and hours: Sundays (Start Time: 11:00 AM - End Time:  12:00 PM)</div>`)[0];
+                popup_62fe936b5b18fc9ef44cf9f79694f1e4.setContent(html_9c81f3bcd7928a743b4968a23b80a577);
             
         
 
-        marker_8450bc7a1f00c52f3f35a1ae443ad341.bindPopup(popup_ebcdbf701d2def807cef5ce680d81283)
+        marker_8d266c9dcb6a799cc817bb963cf4e81d.bindPopup(popup_62fe936b5b18fc9ef44cf9f79694f1e4)
         ;
 
         
     
     
-            marker_8450bc7a1f00c52f3f35a1ae443ad341.bindTooltip(
+            marker_8d266c9dcb6a799cc817bb963cf4e81d.bindTooltip(
                 `<div>
                      West Side Community Garden | Drop-off Site
                  </div>`,
@@ -1436,7 +1328,7 @@
         
     
                 {
-                    const element = marker_8450bc7a1f00c52f3f35a1ae443ad341.getElement();
+                    const element = marker_8d266c9dcb6a799cc817bb963cf4e81d.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1444,83 +1336,29 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_8450bc7a1f00c52f3f35a1ae443ad341.setIcon(div_icon_e59a5ae47e3329008b9ea80acfec6b9d);
+                marker_8d266c9dcb6a799cc817bb963cf4e81d.setIcon(div_icon_cd192fae97062fdd394519e0c99b1d90);
             
     
-            var marker_0619005f352439633de8e0bf36af5c4d = L.marker(
-                [40.794717, -73.969552],
-                {
-}
-            ).addTo(feature_group_92013df55156688863ff1b3740c69ac8);
+            feature_group_b95222e3d5edde2863bf4f9e35e98875.addTo(map_d26e7e6d2dc90341942d5c3037f06184);
         
     
-            var div_icon_c321203fb8f89e1aa54aa5ced5a45397 = L.divIcon({
-  "html": "\u003cdiv style=\"width:18px;height:18px;background:white;border:1px solid #2471a3;border-radius:50%;display:flex;align-items:center;justify-content:center;\"\u003e\u003ci class=\"fa-solid fa-leaf\" style=\"color:#2471a3;font-size:11px;\"\u003e\u003c/i\u003e\u003c/div\u003e",
-  "iconSize": [18, 18],
-  "iconAnchor": [9, 9],
-  "className": "empty",
-});
-        
-    
-        var popup_508c99b38fdfad3b34d0bfa41892ce05 = L.popup({
-  "maxWidth": 350,
-});
-
-        
-            
-                var html_819729b198c1297700d7b23b05b67a4b = $(`<div id="html_819729b198c1297700d7b23b05b67a4b" style="width: 100.0%; height: 100.0%;"><strong>97th Street Greenmarket</strong><br>Type: Drop-off Site<br>Notes: No meat, bones, or dairy<br>Open months: Year Round<br>Open days and hours: Friday (Start Time: 8:00 AM - End Time:  12:30 PM)</div>`)[0];
-                popup_508c99b38fdfad3b34d0bfa41892ce05.setContent(html_819729b198c1297700d7b23b05b67a4b);
-            
-        
-
-        marker_0619005f352439633de8e0bf36af5c4d.bindPopup(popup_508c99b38fdfad3b34d0bfa41892ce05)
-        ;
-
-        
-    
-    
-            marker_0619005f352439633de8e0bf36af5c4d.bindTooltip(
-                `<div>
-                     97th Street Greenmarket | Drop-off Site
-                 </div>`,
-                {
-  "sticky": true,
-}
-            );
-        
-    
-                {
-                    const element = marker_0619005f352439633de8e0bf36af5c4d.getElement();
-                    if (element) {
-                        element.style.width = "";
-                        element.style.height = "";
-                        element.style.marginLeft = "";
-                        element.style.marginTop = "";
-                    }
-                }
-                marker_0619005f352439633de8e0bf36af5c4d.setIcon(div_icon_c321203fb8f89e1aa54aa5ced5a45397);
-            
-    
-            feature_group_92013df55156688863ff1b3740c69ac8.addTo(map_f4aa8a348a1b40849bbabe005b2d5d16);
-        
-    
-            var layer_control_5b079ab6f81ec1838d1cfe52359669d8_layers = {
+            var layer_control_6eb375c1198c600a91c4cae9580a129e_layers = {
                 base_layers : {
                 },
                 overlays :  {
-                    "Bins (orange): 29" : feature_group_63e67d34c2e04e0d167e74d6bb8faf78,
-                    "Drop-off Sites (blue leaf pins): 4" : feature_group_92013df55156688863ff1b3740c69ac8,
+                    "Bins (orange): 29" : feature_group_fa603d4ce55eb4b63ea05261b7adfa81,
+                    "Drop-off Sites (blue leaf pins): 1" : feature_group_b95222e3d5edde2863bf4f9e35e98875,
                 },
             };
-            let layer_control_5b079ab6f81ec1838d1cfe52359669d8 = L.control.layers(
-                layer_control_5b079ab6f81ec1838d1cfe52359669d8_layers.base_layers,
-                layer_control_5b079ab6f81ec1838d1cfe52359669d8_layers.overlays,
+            let layer_control_6eb375c1198c600a91c4cae9580a129e = L.control.layers(
+                layer_control_6eb375c1198c600a91c4cae9580a129e_layers.base_layers,
+                layer_control_6eb375c1198c600a91c4cae9580a129e_layers.overlays,
                 {
   "position": "topright",
   "collapsed": false,
   "autoZIndex": true,
 }
-            ).addTo(map_f4aa8a348a1b40849bbabe005b2d5d16);
+            ).addTo(map_d26e7e6d2dc90341942d5c3037f06184);
 
         
 </script>
